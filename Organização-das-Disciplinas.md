@@ -7,3 +7,5 @@ Cada disciplina possui sua própria pasta localizada em ```disciplinas/{Nome da 
 |**Conteúdos**     | Seção onde os alunos podem disponibilizar os materiais. Nela podem haver múltiplas subseções, dependendo da disciplina e do conteúdo disponível.|
 
 Para criar a pasta e o template do Readme, você pode usar o script disponível na pasta `scripts`. Basta executá - lo com `lua createDiscipline.lua` e preencher os dados necessários.
+
+Apesar do Readme da seção ter uma estrutura base, nada impede que você adicione suas próprias seções e subseções caso ache pertinente. 
